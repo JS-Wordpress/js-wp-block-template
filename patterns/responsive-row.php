@@ -1,5 +1,4 @@
 <?php
-
 /**
  * Title: Responsive Row example
  * Slug: jstemplate/responsive-row
