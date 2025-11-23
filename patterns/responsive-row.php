@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Title: Responsive Row example
  * Slug: jstemplate/responsive-row
@@ -17,9 +18,13 @@
         <h2 class="wp-block-heading">Tituskirche (TiKi)</h2>
         <!-- /wp:heading -->
 
-        <!-- wp:html -->
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4347.306954066146!2d8.6051508868838!3d47.411554826494246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479aa1b205dec79b%3A0x3ed75e1d62894291!2sSpitzackerstrasse%2012%2C%208304%20Wallisellen!5e1!3m2!1sen!2sch!4v1762871047551!5m2!1sen!2sch" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        <!-- /wp:html -->
+        <!-- wp:image {"width":"100%","linkDestination":"none"} -->
+        <figure class="wp-block-image size-large is-resized">
+            <img
+                src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/asset1.jpg"
+                alt="Bild 1" />
+        </figure>
+        <!-- /wp:image -->
     </div>
     <!-- /wp:group -->
 
@@ -28,9 +33,13 @@
         <h2 class="wp-block-heading">Schützenhaus Wallisellen</h2>
         <!-- /wp:heading -->
 
-        <!-- wp:html -->
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4346.364630060118!2d8.59195840427767!3d47.42297161025035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479aa0386a769467%3A0xbd5647312d1a8423!2sSch%C3%BCtzenhaus%20Wallisellen!5e1!3m2!1sen!2sch!4v1762871204747!5m2!1sen!2sch" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        <!-- /wp:html -->
+        <!-- wp:image {"width":"100%","linkDestination":"none"} -->
+        <figure class="wp-block-image size-large is-resized">
+            <img
+                src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/asset1.jpg"
+                alt="Bild 2" />
+        </figure>
+        <!-- /wp:image -->
     </div>
     <!-- /wp:group -->
 </div>

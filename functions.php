@@ -46,16 +46,16 @@ function jstemplate_pattern_categories()
     register_block_pattern_category(
         'jstemplate_page',
         array(
-            'label'       => __('Pages', 'jstemplate'),
-            'description' => __('A collection of full page layouts.', 'jstemplate'),
+            'label'       => __('Pages', 'js-wp-block-template'),
+            'description' => __('A collection of full page layouts.', 'js-wp-block-template'),
         )
     );
 
     register_block_pattern_category(
         'jstemplate_text',
         array(
-            'label'       => __('Text', 'jstemplate'),
-            'description' => __('Text and text-image sections.', 'jstemplate'),
+            'label'       => __('Text', 'js-wp-block-template'),
+            'description' => __('Text and text-image sections.', 'js-wp-block-template'),
         )
     );
 }

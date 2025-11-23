@@ -1,16 +1,16 @@
 /*
-Theme Name: JS Block Theme
+Theme Name: JS WP Block Template
 Author: totoluto
 Author URI: https://github.com/JS-Wordpress
 Description: A block theme dedicated for Jungschar groups in switzerland.
 Requires at least: 6.7
-Tested up to: 6.8.3
+Tested up to: 6.8
 Requires PHP: 
-Version: 1.1
+Version: 1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: jstemplate
-Tags: block-theme, full-site-editing, responsive, accessibility-ready, custom-colors, custom-logo, custom-menu, custom-header, custom-background, editor-style, threaded-comments, translation-ready, gutenberg-ready, two-columns, three-columns, wide-blocks, featured-images, theme-options
+Tags: full-site-editing, custom-colors, custom-logo, custom-menu, custom-header, custom-background, two-columns, three-columns, wide-blocks, featured-images, theme-options
 */
 
 a {

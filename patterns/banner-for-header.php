@@ -14,12 +14,12 @@
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"flex","orientation":"vertical","flexWrap":"nowrap","justifyContent":"stretch"}} -->
 <div class="wp-block-group">
-    <!-- wp:cover {"url":"<?= esc_url(get_template_directory_uri()); ?>/assets/images/banner.jpg","dimRatio":50,"overlayColor":"black","isUserOverlayColor":true,"focalPoint":{"x":0.5,"y":0},"minHeight":278,"minHeightUnit":"px","layout":{"type":"default"}} -->
+    <!-- wp:cover {"url":"<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/banner.jpg","dimRatio":50,"overlayColor":"black","isUserOverlayColor":true,"focalPoint":{"x":0.5,"y":0},"minHeight":278,"minHeightUnit":"px","layout":{"type":"default"}} -->
     <div class="wp-block-cover" style="min-height:278px">
         <span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim"></span>
         <img class="wp-block-cover__image-background" 
             alt="" 
-            src="<?= esc_url(get_template_directory_uri()); ?>/assets/images/banner.jpg" 
+            src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/banner.jpg" 
             style="object-position:50% 0%" 
             data-object-fit="cover" 
             data-object-position="50% 0%" 

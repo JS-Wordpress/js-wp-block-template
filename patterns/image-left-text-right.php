@@ -17,7 +17,7 @@
     <!-- wp:image {"linkDestination":"none"} -->
     <figure class="wp-block-image">
         <img
-            src="<?= esc_url(get_template_directory_uri()); ?>/assets/images/asset1.jpg"
+            src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/asset1.jpg"
             alt="Bild 1"
         />
     </figure>
