@@ -1,0 +1,512 @@
+# Copyright (C) 2026 totoluto
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-07T22:08:07+00:00\n"
+"Project-Id-Version: JS WP Block Template 1.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/js-wp-block-template\n"
+"X-Domain: js-wp-block-template\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "JS WP Block Template"
+msgstr ""
+
+#. Description of the theme
+#: style.css:4
+msgid "An outdoor-inspired block theme for Jungschar groups in Switzerland, with accessible colours, local fonts and editable layouts."
+msgstr ""
+
+#. Author of the theme
+#: style.css:3
+msgid "totoluto"
+msgstr ""
+
+#: functions.php:36
+msgid "Secondary"
+msgstr ""
+
+#: functions.php:37
+msgid "Subtle"
+msgstr ""
+
+#: functions.php:38
+msgid "Destructive"
+msgstr ""
+
+#: functions.php:39
+msgid "Text link"
+msgstr ""
+
+#: functions.php:51
+msgid "Jungschar pages"
+msgstr ""
+
+#: functions.php:55
+msgid "Jungschar sections"
+msgstr ""
+
+#: functions.php:92
+#: patterns/more-posts.php:11
+msgid "More stories"
+msgstr ""
+
+#: patterns/banner-for-header.php:3
+msgctxt "Pattern title"
+msgid "Outdoor introduction"
+msgstr ""
+
+#: patterns/banner-for-header.php:5
+msgctxt "Pattern description"
+msgid "An editable photograph, introduction and first-visit links."
+msgstr ""
+
+#: patterns/banner-for-header.php:12
+msgid "This is Jungschar!"
+msgstr ""
+
+#: patterns/banner-for-header.php:16
+msgid "Spending time outside, discovering new things and making friends. Our Jungschar brings children and young people together."
+msgstr ""
+
+#: patterns/banner-for-header.php:21
+msgid "Get to know us"
+msgstr ""
+
+#: patterns/banner-for-header.php:25
+#: patterns/responsive-row.php:12
+msgid "Your first visit"
+msgstr ""
+
+#: patterns/comments.php:3
+msgctxt "Pattern title"
+msgid "Post discussion"
+msgstr ""
+
+#: patterns/footer.php:3
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:6
+msgctxt "Pattern description"
+msgid "Local site identity, navigation and search without preset affiliations."
+msgstr ""
+
+#: patterns/footer.php:15
+msgid "News and information from our Jungschar."
+msgstr ""
+
+#: patterns/header.php:3
+msgctxt "Pattern title"
+msgid "Header Navigation"
+msgstr ""
+
+#: patterns/header.php:6
+msgctxt "Pattern description"
+msgid "Site identity and accessible responsive navigation."
+msgstr ""
+
+#: patterns/home-introduction.php:3
+msgctxt "Pattern title"
+msgid "Homepage or posts-index introduction"
+msgstr ""
+
+#: patterns/home-introduction.php:10
+msgid "News"
+msgstr ""
+
+#: patterns/homepage.php:3
+msgctxt "Pattern title"
+msgid "Jungschar homepage"
+msgstr ""
+
+#: patterns/homepage.php:5
+msgctxt "Pattern description"
+msgid "A complete editable landing page with an introduction, activities, meeting information and latest news."
+msgstr ""
+
+#: patterns/image-left-text-right.php:3
+msgctxt "Pattern title"
+msgid "Outdoor photograph and text"
+msgstr ""
+
+#: patterns/image-left-text-right.php:6
+msgctxt "Pattern description"
+msgid "A replaceable photograph and a short activity introduction."
+msgstr ""
+
+#: patterns/image-left-text-right.php:12
+#: patterns/landing-content.php:31
+msgid "Marshmallows roasting over a small campfire."
+msgstr ""
+
+#: patterns/image-left-text-right.php:18
+msgid "Small adventures. Shared stories."
+msgstr ""
+
+#: patterns/image-left-text-right.php:22
+msgid "Time outside brings us together. From an afternoon of games to a few days at camp, the best memories are the ones we make together."
+msgstr ""
+
+#: patterns/landing-content.php:3
+msgctxt "Pattern title"
+msgid "Jungschar introduction and practical information"
+msgstr ""
+
+#: patterns/landing-content.php:13
+msgid "Who we are"
+msgstr ""
+
+#: patterns/landing-content.php:17
+msgid "In Jungschar, children and young people meet to play together, try new things and explore nature. Everyone should have a place in the group."
+msgstr ""
+
+#: patterns/landing-content.php:21
+msgid "A leadership team prepares the activities and accompanies the children. Games, creative projects and time together are part of our afternoons."
+msgstr ""
+
+#: patterns/landing-content.php:25
+msgid "[Age groups or school years]"
+msgstr ""
+
+#: patterns/landing-content.php:40
+msgid "What we do"
+msgstr ""
+
+#: patterns/landing-content.php:46
+msgid "Play and explore"
+msgstr ""
+
+#: patterns/landing-content.php:50
+msgid "Outdoor games, treasure hunts and time in the woods. A good idea and a place outside can be the start of an afternoon together."
+msgstr ""
+
+#: patterns/landing-content.php:56
+msgid "Build and try things"
+msgstr ""
+
+#: patterns/landing-content.php:60
+msgid "Wood, rope and craft materials become things we design, build and try out together."
+msgstr ""
+
+#: patterns/landing-content.php:66
+msgid "Camps and community"
+msgstr ""
+
+#: patterns/landing-content.php:70
+msgid "Cooking together, sitting around a fire and spending several days away. Camp leaves time for shared experiences and conversations."
+msgstr ""
+
+#: patterns/landing-content.php:81
+msgid "Where we meet"
+msgstr ""
+
+#: patterns/landing-content.php:85
+msgid "[Your meeting place]"
+msgstr ""
+
+#: patterns/landing-content.php:89
+msgid "[Street, postcode and town]"
+msgstr ""
+
+#: patterns/landing-content.php:93
+msgid "The meeting place can change for outings and outdoor games. Ask our leadership team about the time and place before your first visit."
+msgstr ""
+
+#: patterns/landing-content.php:99
+msgid "First time with us?"
+msgstr ""
+
+#: patterns/landing-content.php:103
+msgid "If you would like to get to know our Jungschar, contact our leadership team. We can explain which group fits and arrange a first visit."
+msgstr ""
+
+#: patterns/landing-content.php:107
+msgid "[Contact person and email address]"
+msgstr ""
+
+#: patterns/landing-content.php:111
+msgid "Ask us what to bring and what families need to know about clothing, weather and costs."
+msgstr ""
+
+#: patterns/latest-news.php:3
+msgctxt "Pattern title"
+msgid "Latest news for a landing page"
+msgstr ""
+
+#: patterns/more-posts.php:3
+msgctxt "Pattern title"
+msgid "More stories carousel"
+msgstr ""
+
+#: patterns/more-posts.php:14
+msgid "Scroll sideways for more stories."
+msgstr ""
+
+#: patterns/more-posts.php:32
+msgid "No other posts yet."
+msgstr ""
+
+#: patterns/news-heading.php:3
+msgctxt "Pattern title"
+msgid "Latest adventures heading"
+msgstr ""
+
+#: patterns/news-heading.php:11
+msgid "News from our Jungschar"
+msgstr ""
+
+#: patterns/not-found.php:3
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/not-found.php:9
+msgid "A little off the trail"
+msgstr ""
+
+#: patterns/not-found.php:12
+msgid "This path leads somewhere else."
+msgstr ""
+
+#: patterns/not-found.php:15
+msgid "We could not find this page. Search for what you need or head back to the start."
+msgstr ""
+
+#: patterns/not-found.php:21
+msgid "Back to the start"
+msgstr ""
+
+#: patterns/post-items.php:3
+msgctxt "Pattern title"
+msgid "Post summaries and empty state"
+msgstr ""
+
+#: patterns/post-items.php:26
+msgid "No stories found. Try another search or come back for our next adventure."
+msgstr ""
+
+#: patterns/post-list.php:3
+msgctxt "Pattern title"
+msgid "Inherited posts and pagination"
+msgstr ""
+
+#: patterns/responsive-row.php:3
+msgctxt "Pattern title"
+msgid "Two practical information sections"
+msgstr ""
+
+#: patterns/responsive-row.php:6
+msgctxt "Pattern description"
+msgid "Two editable information sections that stack on small screens."
+msgstr ""
+
+#: patterns/responsive-row.php:16
+msgid "Explain which ages can join, what to bring and whether families should get in touch beforehand."
+msgstr ""
+
+#: patterns/responsive-row.php:22
+msgid "Good to know"
+msgstr ""
+
+#: patterns/responsive-row.php:26
+msgid "Add practical details about clothing, weather, costs and a contact for questions."
+msgstr ""
+
+#: patterns/section.php:3
+msgctxt "Pattern title"
+msgid "Meeting place introduction"
+msgstr ""
+
+#: patterns/section.php:6
+msgctxt "Pattern description"
+msgid "A short, editable introduction to your local meeting place."
+msgstr ""
+
+#: patterns/section.php:12
+msgid "Where our adventures begin."
+msgstr ""
+
+#: patterns/section.php:15
+msgid "Add your meeting place, directions and arrival time here. Let families know where to find the latest programme and whom to contact before their first visit."
+msgstr ""
+
+#: patterns/text-left-right-image.php:3
+msgctxt "Pattern title"
+msgid "Text and outdoor photograph"
+msgstr ""
+
+#: patterns/text-left-right-image.php:6
+msgctxt "Pattern description"
+msgid "An introduction with text on the left and a replaceable photograph."
+msgstr ""
+
+#: patterns/text-left-right-image.php:12
+msgid "Room to explore."
+msgstr ""
+
+#: patterns/text-left-right-image.php:16
+msgid "A woodland game, a new friendship, something made with your own hands. There is space here to try things out and be yourself."
+msgstr ""
+
+#: patterns/text-left-right-image.php:22
+msgid "A sunlit woodland clearing with a path and picnic tables."
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Compact"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Section"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Spacious"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra spacious"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Coral"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Black"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Logo blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Deep blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Teal"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Mist"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Slate"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cloud blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System sans-serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sour Gummy"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""

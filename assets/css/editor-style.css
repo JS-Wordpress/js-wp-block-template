@@ -1,10 +1,9 @@
-/*
- * Link styles
- * https://github.com/WordPress/gutenberg/issues/42319
- */
-a {
-	text-decoration-thickness: 1px !important;
-	text-underline-offset: .1em;
+/* Keep the editor canvas consistent without imposing the front-end shell. */
+.editor-styles-wrapper .jstemplate-main {
+	min-height: auto;
 }
 
-@import url("../../style.css");
+.editor-styles-wrapper .jstemplate-header,
+.editor-styles-wrapper .jstemplate-footer {
+	margin-block: 0;
+}

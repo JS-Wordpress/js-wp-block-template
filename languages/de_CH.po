@@ -1,0 +1,594 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: JS WP Block Template 1.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/js-wp-block-template\n"
+"POT-Creation-Date: 2026-12-07T17:36:34+00:00\n"
+"PO-Revision-Date: 2026-12-07T22:08:08+00:00\n"
+"Last-Translator: JS WP Block Template contributors\n"
+"Language-Team: German (Switzerland)\n"
+"Language: de_CH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: js-wp-block-template\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "JS WP Block Template"
+msgstr "JS WP Block Template"
+
+#. Description of the theme
+#: style.css:4
+msgid ""
+"An outdoor-inspired block theme for Jungschar groups in Switzerland, with "
+"accessible colours, local fonts and editable layouts."
+msgstr ""
+"Ein von der Natur inspiriertes Block-Theme für Jungscharen in der Schweiz, "
+"mit gut lesbaren Farben, lokalen Schriften und anpassbaren Layouts."
+
+#. Author of the theme
+#: style.css:3
+msgid "totoluto"
+msgstr "totoluto"
+
+#: functions.php:36
+msgid "Secondary"
+msgstr "Sekundär"
+
+#: functions.php:37
+msgid "Subtle"
+msgstr "Dezent"
+
+#: functions.php:38
+msgid "Destructive"
+msgstr "Warnung"
+
+#: functions.php:39
+msgid "Text link"
+msgstr "Textlink"
+
+#: functions.php:51
+msgid "Jungschar pages"
+msgstr "Jungschar-Seiten"
+
+#: functions.php:55
+msgid "Jungschar sections"
+msgstr "Jungschar-Abschnitte"
+
+#: functions.php:92 patterns/more-posts.php:11
+msgid "More stories"
+msgstr "Weitere Beiträge"
+
+#: patterns/banner-for-header.php:3
+msgctxt "Pattern title"
+msgid "Outdoor introduction"
+msgstr "Einstieg mit Naturbild"
+
+#: patterns/banner-for-header.php:5
+msgctxt "Pattern description"
+msgid "An editable photograph, introduction and first-visit links."
+msgstr "Ein austauschbares Foto, eine Einführung und Links zum Kennenlernen."
+
+#: patterns/banner-for-header.php:12
+msgid "This is Jungschar!"
+msgstr "Das ist Jungschar!"
+
+#: patterns/banner-for-header.php:16
+msgid ""
+"Spending time outside, discovering new things and making friends. Our "
+"Jungschar brings children and young people together."
+msgstr ""
+"Gemeinsam draussen sein, Neues entdecken und Freundschaften schliessen. "
+"Unsere Jungschar bringt Kinder und Jugendliche zusammen."
+
+#: patterns/banner-for-header.php:21
+msgid "Get to know us"
+msgstr "Jungschar kennenlernen"
+
+#: patterns/banner-for-header.php:25 patterns/responsive-row.php:12
+msgid "Your first visit"
+msgstr "Dein erster Besuch"
+
+#: patterns/comments.php:3
+msgctxt "Pattern title"
+msgid "Post discussion"
+msgstr "Kommentare zum Beitrag"
+
+#: patterns/footer.php:3
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Fussbereich"
+
+#: patterns/footer.php:6
+msgctxt "Pattern description"
+msgid ""
+"Local site identity, navigation and search without preset affiliations."
+msgstr ""
+"Eigener Seitenname, Navigation und Suche ohne vorgegebene "
+"Verbandszugehörigkeit."
+
+#: patterns/footer.php:15
+msgid "News and information from our Jungschar."
+msgstr "Neuigkeiten und Informationen aus unserer Jungschar."
+
+#: patterns/header.php:3
+msgctxt "Pattern title"
+msgid "Header Navigation"
+msgstr "Kopfbereich mit Navigation"
+
+#: patterns/header.php:6
+msgctxt "Pattern description"
+msgid "Site identity and accessible responsive navigation."
+msgstr ""
+"Eigener Seitenname und eine zugängliche Navigation für alle "
+"Bildschirmgrössen."
+
+#: patterns/home-introduction.php:3
+msgctxt "Pattern title"
+msgid "Homepage or posts-index introduction"
+msgstr "Einstieg für Startseite oder Beitragsübersicht"
+
+#: patterns/home-introduction.php:10
+msgid "News"
+msgstr "Neuigkeiten"
+
+#: patterns/homepage.php:3
+msgctxt "Pattern title"
+msgid "Jungschar homepage"
+msgstr "Jungschar-Startseite"
+
+#: patterns/homepage.php:5
+msgctxt "Pattern description"
+msgid ""
+"A complete editable landing page with an introduction, activities, meeting "
+"information and latest news."
+msgstr ""
+"Eine vollständig bearbeitbare Startseite mit Vorstellung, Aktivitäten, "
+"Treffpunkt und Neuigkeiten."
+
+#: patterns/image-left-text-right.php:3
+msgctxt "Pattern title"
+msgid "Outdoor photograph and text"
+msgstr "Naturbild und Text"
+
+#: patterns/image-left-text-right.php:6
+msgctxt "Pattern description"
+msgid "A replaceable photograph and a short activity introduction."
+msgstr "Ein austauschbares Bild und eine kurze Vorstellung der Aktivitäten."
+
+#: patterns/image-left-text-right.php:12 patterns/landing-content.php:31
+msgid "Marshmallows roasting over a small campfire."
+msgstr "Marshmallows über einem kleinen Lagerfeuer."
+
+#: patterns/image-left-text-right.php:18
+msgid "Small adventures. Shared stories."
+msgstr "Kleine Abenteuer. Gemeinsame Geschichten."
+
+#: patterns/image-left-text-right.php:22
+msgid ""
+"Time outside brings us together. From an afternoon of games to a few days at"
+" camp, the best memories are the ones we make together."
+msgstr ""
+"Draussen sein verbindet. Ob ein Nachmittag voller Spiele oder ein paar Tage "
+"im Lager: Die schönsten Erinnerungen entstehen gemeinsam."
+
+#: patterns/landing-content.php:3
+msgctxt "Pattern title"
+msgid "Jungschar introduction and practical information"
+msgstr "Vorstellung der Jungschar und praktische Informationen"
+
+#: patterns/landing-content.php:13
+msgid "Who we are"
+msgstr "Wer wir sind"
+
+#: patterns/landing-content.php:17
+msgid ""
+"In Jungschar, children and young people meet to play together, try new "
+"things and explore nature. Everyone should have a place in the group."
+msgstr ""
+"In der Jungschar treffen sich Kinder und Jugendliche, um miteinander zu "
+"spielen, Neues auszuprobieren und die Natur zu entdecken. Uns ist wichtig, "
+"dass alle ihren Platz in der Gruppe finden."
+
+#: patterns/landing-content.php:21
+msgid ""
+"A leadership team prepares the activities and accompanies the children. "
+"Games, creative projects and time together are part of our afternoons."
+msgstr ""
+"Unser Leitungsteam bereitet die Aktivitäten vor und begleitet die Kinder. "
+"Spiele, kreative Projekte und Zeit miteinander gehören zu unseren "
+"Nachmittagen."
+
+#: patterns/landing-content.php:25
+msgid "[Age groups or school years]"
+msgstr "[Altersgruppen oder Schulstufen ergänzen]"
+
+#: patterns/landing-content.php:40
+msgid "What we do"
+msgstr "Was wir machen"
+
+#: patterns/landing-content.php:46
+msgid "Play and explore"
+msgstr "Spielen und entdecken"
+
+#: patterns/landing-content.php:50
+msgid ""
+"Outdoor games, treasure hunts and time in the woods. A good idea and a place"
+" outside can be the start of an afternoon together."
+msgstr ""
+"Geländespiele, Schnitzeljagden und Zeit im Wald. Eine gute Idee und ein "
+"Platz draussen reichen oft für einen gemeinsamen Nachmittag."
+
+#: patterns/landing-content.php:56
+msgid "Build and try things"
+msgstr "Bauen und ausprobieren"
+
+#: patterns/landing-content.php:60
+msgid ""
+"Wood, rope and craft materials become things we design, build and try out "
+"together."
+msgstr ""
+"Mit Holz, Seil oder Bastelmaterial entstehen Dinge, die wir selbst "
+"gestalten, bauen und zusammen ausprobieren."
+
+#: patterns/landing-content.php:66
+msgid "Camps and community"
+msgstr "Lager und Gemeinschaft"
+
+#: patterns/landing-content.php:70
+msgid ""
+"Cooking together, sitting around a fire and spending several days away. Camp"
+" leaves time for shared experiences and conversations."
+msgstr ""
+"Zusammen kochen, am Feuer sitzen und mehrere Tage unterwegs sein. Im Lager "
+"ist Zeit für gemeinsame Erlebnisse und Gespräche."
+
+#: patterns/landing-content.php:81
+msgid "Where we meet"
+msgstr "Wo wir uns treffen"
+
+#: patterns/landing-content.php:85
+msgid "[Your meeting place]"
+msgstr "[Treffpunkt ergänzen]"
+
+#: patterns/landing-content.php:89
+msgid "[Street, postcode and town]"
+msgstr "[Strasse, PLZ und Ort ergänzen]"
+
+#: patterns/landing-content.php:93
+msgid ""
+"The meeting place can change for outings and outdoor games. Ask our "
+"leadership team about the time and place before your first visit."
+msgstr ""
+"Bei Ausflügen und Geländespielen kann der Treffpunkt wechseln. Erkundige "
+"dich vor deinem ersten Besuch beim Leitungsteam nach Zeit und Ort."
+
+#: patterns/landing-content.php:99
+msgid "First time with us?"
+msgstr "Zum ersten Mal dabei?"
+
+#: patterns/landing-content.php:103
+msgid ""
+"If you would like to get to know our Jungschar, contact our leadership team."
+" We can explain which group fits and arrange a first visit."
+msgstr ""
+"Du möchtest unsere Jungschar kennenlernen? Melde dich bei unserem "
+"Leitungsteam. Wir erklären dir, welche Gruppe passt und wann ein erster "
+"Besuch möglich ist."
+
+#: patterns/landing-content.php:107
+msgid "[Contact person and email address]"
+msgstr "[Kontaktperson und E-Mail ergänzen]"
+
+#: patterns/landing-content.php:111
+msgid ""
+"Ask us what to bring and what families need to know about clothing, weather "
+"and costs."
+msgstr ""
+"Frag uns, was du mitbringen sollst und was du zu Kleidung, Wetter und Kosten"
+" wissen musst."
+
+#: patterns/latest-news.php:3
+msgctxt "Pattern title"
+msgid "Latest news for a landing page"
+msgstr "Neuigkeiten für die Startseite"
+
+#: patterns/more-posts.php:3
+msgctxt "Pattern title"
+msgid "More stories carousel"
+msgstr "Weitere Beiträge als Karussell"
+
+#: patterns/more-posts.php:14
+msgid "Scroll sideways for more stories."
+msgstr "Seitlich scrollen, um weitere Beiträge zu entdecken."
+
+#: patterns/more-posts.php:32
+msgid "No other posts yet."
+msgstr "Noch keine weiteren Beiträge."
+
+#: patterns/news-heading.php:3
+msgctxt "Pattern title"
+msgid "Latest adventures heading"
+msgstr "Überschrift für neue Abenteuer"
+
+#: patterns/news-heading.php:11
+msgid "News from our Jungschar"
+msgstr "Neuigkeiten"
+
+#: patterns/not-found.php:3
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Seite nicht gefunden"
+
+#: patterns/not-found.php:9
+msgid "A little off the trail"
+msgstr "Ein wenig vom Weg abgekommen"
+
+#: patterns/not-found.php:12
+msgid "This path leads somewhere else."
+msgstr "Dieser Weg führt woanders hin."
+
+#: patterns/not-found.php:15
+msgid ""
+"We could not find this page. Search for what you need or head back to the "
+"start."
+msgstr ""
+"Diese Seite haben wir nicht gefunden. Suche nach dem gewünschten Inhalt oder"
+" gehe zurück zum Anfang."
+
+#: patterns/not-found.php:21
+msgid "Back to the start"
+msgstr "Zurück zum Anfang"
+
+#: patterns/post-items.php:3
+msgctxt "Pattern title"
+msgid "Post summaries and empty state"
+msgstr "Beitragsübersicht und leere Ansicht"
+
+#: patterns/post-items.php:26
+msgid ""
+"No stories found. Try another search or come back for our next adventure."
+msgstr ""
+"Keine Geschichten gefunden. Versuche eine andere Suche oder schau für unser "
+"nächstes Abenteuer wieder vorbei."
+
+#: patterns/post-list.php:3
+msgctxt "Pattern title"
+msgid "Inherited posts and pagination"
+msgstr "Beiträge und Seitennavigation der aktuellen Ansicht"
+
+#: patterns/responsive-row.php:3
+msgctxt "Pattern title"
+msgid "Two practical information sections"
+msgstr "Zwei Abschnitte für praktische Informationen"
+
+#: patterns/responsive-row.php:6
+msgctxt "Pattern description"
+msgid "Two editable information sections that stack on small screens."
+msgstr ""
+"Zwei anpassbare Informationsabschnitte, die auf kleinen Bildschirmen "
+"untereinander stehen."
+
+#: patterns/responsive-row.php:16
+msgid ""
+"Explain which ages can join, what to bring and whether families should get "
+"in touch beforehand."
+msgstr ""
+"Erklärt, für welches Alter das Angebot ist, was mitzubringen ist und ob sich"
+" Familien vorher melden sollen."
+
+#: patterns/responsive-row.php:22
+msgid "Good to know"
+msgstr "Gut zu wissen"
+
+#: patterns/responsive-row.php:26
+msgid ""
+"Add practical details about clothing, weather, costs and a contact for "
+"questions."
+msgstr ""
+"Ergänzt praktische Angaben zu Kleidung, Wetter und Kosten sowie eine "
+"Kontaktperson für Fragen."
+
+#: patterns/section.php:3
+msgctxt "Pattern title"
+msgid "Meeting place introduction"
+msgstr "Vorstellung des Treffpunkts"
+
+#: patterns/section.php:6
+msgctxt "Pattern description"
+msgid "A short, editable introduction to your local meeting place."
+msgstr "Eine kurze, anpassbare Vorstellung eures Treffpunkts."
+
+#: patterns/section.php:12
+msgid "Where our adventures begin."
+msgstr "Wo unsere Abenteuer beginnen."
+
+#: patterns/section.php:15
+msgid ""
+"Add your meeting place, directions and arrival time here. Let families know "
+"where to find the latest programme and whom to contact before their first "
+"visit."
+msgstr ""
+"Ergänzt hier euren Treffpunkt, den Weg dorthin und die Ankunftszeit. Zeigt "
+"Familien, wo sie das aktuelle Programm finden und an wen sie sich vor dem "
+"ersten Besuch wenden können."
+
+#: patterns/text-left-right-image.php:3
+msgctxt "Pattern title"
+msgid "Text and outdoor photograph"
+msgstr "Text und Naturbild"
+
+#: patterns/text-left-right-image.php:6
+msgctxt "Pattern description"
+msgid "An introduction with text on the left and a replaceable photograph."
+msgstr ""
+"Ein Einstieg mit Text auf der linken Seite und einem austauschbaren Bild."
+
+#: patterns/text-left-right-image.php:12
+msgid "Room to explore."
+msgstr "Raum zum Entdecken."
+
+#: patterns/text-left-right-image.php:16
+msgid ""
+"A woodland game, a new friendship, something made with your own hands. There"
+" is space here to try things out and be yourself."
+msgstr ""
+"Ein Spiel im Wald, eine neue Freundschaft, etwas mit den eigenen Händen "
+"gestalten. Hier gibt es Raum, Neues auszuprobieren und du selbst zu sein."
+
+#: patterns/text-left-right-image.php:22
+msgid "A sunlit woodland clearing with a path and picnic tables."
+msgstr "Eine sonnige Waldlichtung mit einem Weg und Picknicktischen."
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Klein"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Compact"
+msgstr "Kompakt"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr "Mittel"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Gross"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Section"
+msgstr "Abschnitt"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Spacious"
+msgstr "Grosszügig"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra spacious"
+msgstr "Sehr grosszügig"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Coral"
+msgstr "Koralle"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Black"
+msgstr "Schwarz"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Logo blue"
+msgstr "Logo-Blau"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Deep blue"
+msgstr "Dunkelblau"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Teal"
+msgstr "Petrol"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr "Schwarzblau"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Mist"
+msgstr "Nebelgrau"
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr "Weiss"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Slate"
+msgstr "Schiefergrau"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cloud blue"
+msgstr "Wolkenblau"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "Rahmen"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System sans-serif"
+msgstr "Systemschrift"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sour Gummy"
+msgstr "Sour Gummy"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Klein"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr "Normal"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Gross"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr "Sehr gross"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr "Extragross"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr "Titel"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr "Seite ohne Titel"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Kopfbereich"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Fussbereich"
